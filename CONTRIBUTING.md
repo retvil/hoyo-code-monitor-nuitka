@@ -38,7 +38,9 @@ All three must be green before opening a PR.
 1. Bump `APP_VERSION` in `src/constants.py`, `version` in `pyproject.toml`,
    and `MyAppVersion` in `installer.iss` (all three must match).
 2. Update `CHANGELOG.md` (Keep a Changelog format).
-3. Build locally: `pyinstaller genshin-code-monitor.spec --clean && iscc "/DMyAppVersion=<ver>" installer.iss`.
+3. Build locally: `powershell -ExecutionPolicy Bypass -File build_nuitka.ps1 && iscc "/DMyAppVersion=<ver>" installer.iss`
+   (or just `pip install nuitka ordered-set zstandard` + the script; CI does
+   the full Nuitka → Inno pipeline on tag push).
 4. Run `pytest` + `ruff` + `mypy` once more.
 5. `git tag v<version> && git push --tags` — CI creates a draft release;
    review and publish from the GitHub UI.
