@@ -64,7 +64,7 @@ jobs:
           }
           # Only these paths trigger the build/docker jobs.
           $code_paths = $changed -split "`n" | Where-Object {
-            $_ -match '^(src/|tests/|pyproject\.toml|requirements\.txt|genshin-code-monitor\.spec|installer\.iss|\.github/workflows/)'
+            $_ -match '^(src/|tests/|pyproject\.toml|requirements\.txt|build_nuitka\.ps1|installer\.iss|\.github/workflows/)'
           }
           # GitHub expression booleans are lowercase "true"/"false".
           # PowerShell's -not yields $true/$false objects which stringify to
@@ -120,13 +120,16 @@ jobs:
           python -m pip install --upgrade pip
           pip install -e ".[dev]"
 
-      - name: Build executable
-        run: |
-          pyinstaller genshin-code-monitor.spec --clean
+      - name: Install Nuitka
+        run: pip install nuitka ordered-set zstandard
+
+      - name: Build executable (Nuitka folder mode)
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File build_nuitka.ps1
 
       - name: Download VC++ 2015-2022 Redistributable (x64)
         # The Inno script bundles vc_redist.x64.exe so the C extensions in
-        # the PyInstaller bundle (cryptography, lxml, pydantic-core, PIL)
+        # the Nuitka bundle (cryptography, lxml, pydantic-core, PIL)
         # link at first launch on clean systems. 17 MB, re-used if present.
         shell: powershell
         run: |
