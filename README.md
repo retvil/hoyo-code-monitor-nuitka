@@ -185,14 +185,17 @@ Download the latest release from [GitHub Releases](https://github.com/retvil/hoy
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /desktop=no /startup=no
 ```
+
+(Substitute `X.Y.Z-nuitka.N` with the current release, e.g.
+`hoyo-code-monitor-1.6.22-nuitka.0-setup.exe`.)
 
 ### Uninstall
 

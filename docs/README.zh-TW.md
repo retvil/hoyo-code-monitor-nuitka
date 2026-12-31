@@ -99,13 +99,13 @@ HoYoverse 遊戲經常推出限時促銷碼——而且很快就會過期。**Ho
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /desktop=no /startup=no
 ```
 
 ### 解除安裝
