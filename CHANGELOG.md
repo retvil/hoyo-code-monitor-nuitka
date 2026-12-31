@@ -1,5 +1,32 @@
 # Changelog
 
+## [1.6.22-nuitka.0] — 2026-12-31 — release
+
+### Packaging
+
+- **Nuitka packaging fork** — this repository ships the app as a Nuitka
+  folder-mode build (`build_nuitka.ps1`, `--standalone --lto=yes
+  --enable-plugin=anti-bloat`) instead of the PyInstaller onedir build used
+  in upstream `retvil/hoyo-code-monitor`. The PyInstaller `.spec` is removed;
+  CI compiles with Nuitka and caches the Nuitka object cache between runs.
+- **Inno Setup installer** bundles the Nuitka output folder
+  (`dist\hoyo-code-monitor`) and the VC++ 2015-2022 x64 Redistributable so
+  the C extensions link on clean systems.
+- **Playwright driver** bundled via `--include-package=playwright` so
+  `ensure_chromium()` works offline; the Chromium browser itself still
+  auto-downloads on first re-login.
+- All in-app update checks, auto-update script, installer URLs, and
+  documentation now point at `retvil/hoyo-code-monitor-nuitka` instead of
+  the upstream PyInstaller repository.
+- App behaviour is unchanged from upstream 1.6.22 — this release is purely
+  the packaging/tooling layer.
+
+### Notes
+
+- Version line: `1.6.x-nuitka.N` (first release: `1.6.22-nuitka.0`).
+- Subsequent Nuitka-only packaging changes increment the `-nuitka.N` suffix;
+  app-behaviour changes still come from upstream and are noted as such.
+
 ## [1.6.22] — 2026-12-23 — release
 
 ### Fixed
