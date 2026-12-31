@@ -123,6 +123,19 @@ jobs:
       - name: Install Nuitka
         run: pip install nuitka ordered-set zstandard
 
+      - name: Cache Nuitka C-object build
+        # Nuitka compiles 900+ C files per build (~15-25 min). The
+        # --cache-results flag reuses .o files from previous runs when the
+        # source is unchanged, cutting follow-up builds to ~3-5 min.
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/nuitka
+            C:\Users\runneradmin\.cache\nuitka
+          key: nuitka-win-x64-py311-${{ github.sha }}
+          restore-keys: |
+            nuitka-win-x64-py311-
+
       - name: Build executable (Nuitka folder mode)
         shell: powershell
         run: powershell -ExecutionPolicy Bypass -File build_nuitka.ps1
