@@ -57,10 +57,6 @@ $nuitka_args = @(
     # folder; templates_dir() finds them there.
     "--include-data-dir=templates=templates",
     "--include-data-files=config.toml=config.toml",
-    # Playwright driver (node.exe + lib) must be inside the bundle so
-    # ensure_chromium() can install Chromium without a network round-trip
-    # at first re-login.
-    "--include-data-dir=playwright/driver=playwright/driver",
     "--include-package=playwright",
     "--nofollow-import-to=unittest,test,pytest,doctest,pdb,pdbpp",
     "--nofollow-import-to=setuptools,pip,distutils,pkg_resources",
