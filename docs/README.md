@@ -1,4 +1,4 @@
-# HoYo Code Monitor — Documentation
+# HoYo Code Monitor — Documentation (Nuitka)
 
 Local promo-code monitoring and auto-redemption for 5 HoYoverse games.
 
