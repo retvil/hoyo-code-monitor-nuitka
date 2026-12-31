@@ -51,6 +51,10 @@ $nuitka_args = @(
     "--remove-output",
     "--output-dir=dist",
     "--output-filename=hoyo-code-monitor",
+    # Non-interactive CI: allow Nuitka to auto-download dependency tools it
+    # needs (Dependency Walker on Windows) into its local cache without
+    # prompting.
+    "--assume-yes-for-downloads",
     # Nuitka sets sys.frozen=True in the compiled exe, so the source-mode
     # paths.py / cookies_login.py / autostart.py frozen-detection all works
     # unchanged. The data files below land beside the exe in the .dist
