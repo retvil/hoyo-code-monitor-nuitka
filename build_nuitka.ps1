@@ -80,10 +80,10 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-# 5. Nuitka emits "dist\hoyo-code-monitor.dist". Rename it to the layout the
-# Inno script expects ("dist\hoyo-code-monitor") so the [Files] source path
-# keeps working.
-$distDir = "dist\hoyo-code-monitor.dist"
+# 5. Nuitka names the output folder after the entry script it was given
+# ("cli.dist" for "src/cli.py"), not after --output-filename. Rename it to
+# the layout the Inno script expects ("dist\hoyo-code-monitor").
+$distDir = "dist\cli.dist"
 $targetDir = "dist\hoyo-code-monitor"
 if (Test-Path $distDir) {
     if (Test-Path $targetDir) {
