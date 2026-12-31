@@ -105,7 +105,7 @@ v1.6.0 审计修复了 45 个不同严重级别的问题。主要变更：
 
 从 [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) 下载安装程序：
 
-- **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (按用户安装，无需管理员权限)
+- **Windows** — `hoyo-code-monitor-1.6.22-nuitka.0-setup.exe` (按用户安装，无需管理员权限)
 
 静默安装：`setup.exe /S`。组件：桌面快捷方式、Windows 开机自启 (默认全部开启)。
 

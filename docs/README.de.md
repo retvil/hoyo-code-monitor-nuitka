@@ -110,7 +110,7 @@ Die Code-Einlösung ist jetzt transparenter und räumt sich selbst auf:
 
 Installer aus [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) herunterladen:
 
-- **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (Installation pro Benutzer, keine Adminrechte nötig)
+- **Windows** — `hoyo-code-monitor-1.6.22-nuitka.0-setup.exe` (Installation pro Benutzer, keine Adminrechte nötig)
 
 Stille Installation: `setup.exe /S`. Komponenten: Desktop-Verknüpfung, Windows-Autostart (beide standardmäßig an).
 

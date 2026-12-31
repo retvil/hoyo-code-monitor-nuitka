@@ -110,7 +110,7 @@
 
 Скачайте установщик из [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases):
 
-- **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (установка для текущего пользователя, права администратора не нужны)
+- **Windows** — `hoyo-code-monitor-1.6.22-nuitka.0-setup.exe` (установка для текущего пользователя, права администратора не нужны)
 
 Тихая установка: `setup.exe /S`. Компоненты: ярлык на рабочем столе, автозагрузка Windows (оба включены по умолчанию).
 

@@ -140,6 +140,31 @@ Redemption got more transparent and self-cleaning:
 | `api.ennead.cc` (x2 endpoints) | JSON API | Working |
 | Pocket Tactics, TheClick, Eurogamer, MMO Culture, Playnforge | CSS guides | Working |
 
+## Nuitka packaging
+
+This fork ships the app as a [Nuitka](https://nuitka.net) **folder-mode**
+build instead of the PyInstaller onedir build used upstream. The runtime
+behaviour, data layout (`%LOCALAPPDATA%\HoYo Code Monitor`), and Inno
+Setup installer are otherwise identical.
+
+- **Bundle**: Nuitka standalone folder (`dist\hoyo-code-monitor`) — exe +
+  DLLs + data files (templates, config.toml, Playwright driver) side by
+  side, no `_internal`/`_MEIPASS` unpacking step.
+- **Build**: `build_nuitka.ps1` (`--standalone --lto=yes
+  --enable-plugin=anti-bloat`); CI compiles ~900 C files and caches the
+  Nuitka object cache (`actions/cache` on `~/.cache/nuitka`), so the first
+  build is ~15–25 min and subsequent unchanged builds ~3–5 min.
+- **Playwright**: bundled via `--include-package=playwright` + data-file
+  copy of the driver, so `ensure_chromium()` works offline; the Chromium
+  browser itself still auto-downloads on first re-login (as in upstream).
+
+```powershell
+# Local build (MSVC Build Tools required)
+pip install nuitka ordered-set zstandard
+powershell -ExecutionPolicy Bypass -File build_nuitka.ps1
+# -> dist\hoyo-code-monitor\  (package with Inno via installer.iss)
+```
+
 ## Install from the installer
 
 Download the latest release from [GitHub Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases):

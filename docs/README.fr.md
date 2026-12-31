@@ -109,7 +109,7 @@ La rédemption des codes est plus transparente et auto-organisée :
 
 Téléchargez l'installeur depuis [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) :
 
-- **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (installation par utilisateur, sans droits admin)
+- **Windows** — `hoyo-code-monitor-1.6.22-nuitka.0-setup.exe` (installation par utilisateur, sans droits admin)
 
 Installation silencieuse : `setup.exe /S`. Composants : raccourci bureau, démarrage Windows (tous deux activés par défaut).
 

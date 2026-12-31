@@ -90,7 +90,7 @@ HoYoverse ойындары мерзімі шектеулі промокодта�
 
 | Файл | Сипаттама |
 |---|---|
-| `hoyo-code-monitor-X.Y.Z-setup.exe` | Inno Setup инсталляторы (ағымдағы пайдаланушы үшін, әкімші құқықтары қажет емес) |
+| `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` | Inno Setup инсталляторы (ағымдағы пайдаланушы үшін, әкімші құқықтары қажет емес) |
 
 ### Интерактивті орнату
 
@@ -102,13 +102,13 @@ HoYoverse ойындары мерзімі шектеулі промокодта�
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.5.3-setup.exe /S
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.5.3-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.5.3-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /desktop=no /startup=no
 ```
 
 ### Жою

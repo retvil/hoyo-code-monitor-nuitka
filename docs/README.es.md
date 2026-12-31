@@ -91,7 +91,7 @@ Descarga la última versión desde [GitHub Releases](https://github.com/retvil/h
 
 | Archivo | Descripción |
 |---|---|
-| `hoyo-code-monitor-X.Y.Z-setup.exe` | Instalador Inno Setup (por usuario, sin necesidad de derechos de administrador) |
+| `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` | Instalador Inno Setup (por usuario, sin necesidad de derechos de administrador) |
 
 ### Instalación interactiva
 
@@ -103,13 +103,13 @@ Descarga la última versión desde [GitHub Releases](https://github.com/retvil/h
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.5.3-setup.exe /S
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.5.3-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.5.3-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /desktop=no /startup=no
 ```
 
 ### Desinstalación
