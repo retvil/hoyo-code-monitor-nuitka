@@ -1,6 +1,6 @@
 # HoYo Code Monitor
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 **HoYoverseのプロモコードを見逃さない — 5つのゲームに対応したローカル監視・自動交換をあなたのPCで。**
 
@@ -107,7 +107,7 @@ v1.6.0の監査で45件を4つの重要度レベルにわたり修正しまし�
 
 ## 配布ビルド
 
-[Releases](https://github.com/retvil/hoyo-code-monitor/releases) からインストーラをダウンロード:
+[Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) からインストーラをダウンロード:
 
 - **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (ユーザー単位インストール、管理者権限不要)
 

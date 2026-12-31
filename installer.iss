@@ -15,7 +15,7 @@
 
 #define MyAppName "HoYo Code Monitor"
 #define MyAppPublisher "HoYo Code Monitor Contributors"
-#define MyAppURL "https://github.com/retvil/hoyo-code-monitor"
+#define MyAppURL "https://github.com/retvil/hoyo-code-monitor-nuitka"
 #define MyAppExeName "hoyo-code-monitor.exe"
 
 ; CI injects the real version; fall back to the last known release.

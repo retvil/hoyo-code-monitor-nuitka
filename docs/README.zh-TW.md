@@ -1,6 +1,6 @@
 # HoYo Code Monitor
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 [🇬🇧 English](../README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇦 Українська](README.uk.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | **🇹🇼 繁體中文**
 
@@ -83,7 +83,7 @@ HoYoverse 遊戲經常推出限時促銷碼——而且很快就會過期。**Ho
 
 ## 從安裝程式安裝
 
-從 [GitHub Releases](https://github.com/retvil/hoyo-code-monitor/releases) 下載最新版本：
+從 [GitHub Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) 下載最新版本：
 
 | 檔案 | 說明 |
 |---|---|

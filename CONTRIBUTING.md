@@ -1,4 +1,4 @@
-# Contributing to HoYo Code Monitor
+# Contributing to HoYo Code Monitor (Nuitka)
 
 This is a single-author project. PRs and issues are welcome for:
 
@@ -6,11 +6,17 @@ This is a single-author project. PRs and issues are welcome for:
 - New data sources (see `src/sources.py`)
 - i18n strings for a new language (see `src/i18n.py`)
 
+> **Note:** this repo is the Nuitka-packaging fork of
+> [retvil/hoyo-code-monitor](https://github.com/retvil/hoyo-code-monitor).
+> App logic changes belong upstream first and get merged in here; this repo
+> owns the build/packaging layer (`build_nuitka.ps1`, `installer.iss`,
+> the Nuitka section of `ci-cd.yml`).
+
 ## Development setup
 
 ```powershell
-git clone https://github.com/retvil/hoyo-code-monitor
-cd hoyo-code-monitor
+git clone https://github.com/retvil/hoyo-code-monitor-nuitka
+cd hoyo-code-monitor-nuitka
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt

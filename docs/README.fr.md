@@ -1,6 +1,6 @@
 # HoYo Code Monitor
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 **Ne ratez plus jamais un code promo HoYoverse — surveillance locale et échange auto pour 5 jeux, directement sur votre PC.**
 
@@ -107,7 +107,7 @@ La rédemption des codes est plus transparente et auto-organisée :
 
 ## Builds prêtes
 
-Téléchargez l'installeur depuis [Releases](https://github.com/retvil/hoyo-code-monitor/releases) :
+Téléchargez l'installeur depuis [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) :
 
 - **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (installation par utilisateur, sans droits admin)
 

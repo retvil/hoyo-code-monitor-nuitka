@@ -1,6 +1,6 @@
 # HoYo Code Monitor
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 **Никогда больше не пропускайте промокоды HoYoverse — локальный мониторинг и автопогашение для 5 игр прямо на вашем ПК.**
 
@@ -108,7 +108,7 @@
 
 ## Готовые сборки
 
-Скачайте установщик из [Releases](https://github.com/retvil/hoyo-code-monitor/releases):
+Скачайте установщик из [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases):
 
 - **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (установка для текущего пользователя, права администратора не нужны)
 

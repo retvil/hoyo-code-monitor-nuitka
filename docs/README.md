@@ -41,7 +41,7 @@ UI screenshots live in [`screenshots/`](screenshots/) — six languages × six s
 
 **[Nod33Eset](https://github.com/retvil)** | [sdinc.dev](https://sdinc.dev)
 
-- **Issues / PRs:** [github.com/retvil/hoyo-code-monitor/issues](https://github.com/retvil/hoyo-code-monitor/issues)
+- **Issues / PRs:** [github.com/retvil/hoyo-code-monitor-nuitka/issues](https://github.com/retvil/hoyo-code-monitor-nuitka/issues)
 - **Telegram:** [@Nod33Eset](https://t.me/Nod33Eset)
 - **Email:** [hello@sdinc.dev](mailto:hello@sdinc.dev)
 

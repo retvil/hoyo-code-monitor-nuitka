@@ -1,6 +1,11 @@
-# 🎮 HoYo Code Monitor
+# 🎮 HoYo Code Monitor (Nuitka)
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![App](https://img.shields.io/badge/app-windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases/latest) [![Clients](https://img.shields.io/badge/clients-Tray%20%7C%20Web%20%7C%20CLI-purple)](README.md)
+> Nuitka-packaging fork of [retvil/hoyo-code-monitor](https://github.com/retvil/hoyo-code-monitor).
+> Ships the same app compiled with [Nuitka](https://nuitka.net) folder mode
+> instead of PyInstaller — smaller bundle, native start, no extractable
+> bytecode. See the "Packaging" section below for build details.
+
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![App](https://img.shields.io/badge/app-windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases/latest) [![Clients](https://img.shields.io/badge/clients-Tray%20%7C%20Web%20%7C%20CLI-purple)](README.md)
 
 **Local-first Windows monitor + auto-redeemer for HoYoverse promo codes — 5 games, 16 sources, encrypted cookies, web dashboard, no cloud, no telemetry.**
 
@@ -137,11 +142,11 @@ Redemption got more transparent and self-cleaning:
 
 ## Install from the installer
 
-Download the latest release from [GitHub Releases](https://github.com/retvil/hoyo-code-monitor/releases):
+Download the latest release from [GitHub Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases):
 
 | File | Description |
 |---|---|
-| `hoyo-code-monitor-X.Y.Z-setup.exe` | Inno Setup installer (per-user, no admin rights needed) |
+| `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` | Inno Setup installer (per-user, no admin rights needed) |
 
 ### Interactive install
 
@@ -155,13 +160,13 @@ Download the latest release from [GitHub Releases](https://github.com/retvil/hoy
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.6.0-setup.exe /S
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.6.0-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.6.0-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-1.6.22-nuitka.0-setup.exe /S /desktop=no /startup=no
 ```
 
 ### Uninstall

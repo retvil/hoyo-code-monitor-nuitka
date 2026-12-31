@@ -80,7 +80,7 @@ APP_VERSION: str = "1.6.22"
 APP_AUTHOR: str = "Nod33Eset"
 
 # --- Update check (read-only GitHub Releases) ---
-GITHUB_REPO: str = "retvil/hoyo-code-monitor"
+GITHUB_REPO: str = "retvil/hoyo-code-monitor-nuitka"
 RELEASES_API_URL: str = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
 RELEASES_PAGE_URL: str = f"https://github.com/{GITHUB_REPO}/releases/latest"
 UPDATE_CHECK_INTERVAL_SECONDS: int = 21600  # 6h

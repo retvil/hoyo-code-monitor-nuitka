@@ -79,9 +79,9 @@ hoyo-code-monitor-web = "src.web_ui:main"
 hoyo-code-monitor-scheduler = "src.scheduler:main"
 
 [project.urls]
-Homepage = "https://github.com/retvil/hoyo-code-monitor"
-Repository = "https://github.com/retvil/hoyo-code-monitor"
-Issues = "https://github.com/retvil/hoyo-code-monitor/issues"
+Homepage = "https://github.com/retvil/hoyo-code-monitor-nuitka"
+Repository = "https://github.com/retvil/hoyo-code-monitor-nuitka"
+Issues = "https://github.com/retvil/hoyo-code-monitor-nuitka/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
