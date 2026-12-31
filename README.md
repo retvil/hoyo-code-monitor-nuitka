@@ -1,6 +1,11 @@
-# 🎮 HoYo Code Monitor
+# 🎮 HoYo Code Monitor (Nuitka)
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![App](https://img.shields.io/badge/app-windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases/latest) [![Clients](https://img.shields.io/badge/clients-Tray%20%7C%20Web%20%7C%20CLI-purple)](README.md)
+> Nuitka-packaging fork of [retvil/hoyo-code-monitor](https://github.com/retvil/hoyo-code-monitor).
+> Ships the same app compiled with [Nuitka](https://nuitka.net) folder mode
+> instead of PyInstaller — smaller bundle, native start, no extractable
+> bytecode. See the "Packaging" section below for build details.
+
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![App](https://img.shields.io/badge/app-windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases/latest) [![Clients](https://img.shields.io/badge/clients-Tray%20%7C%20Web%20%7C%20CLI-purple)](README.md)
 
 **Local-first Windows monitor + auto-redeemer for HoYoverse promo codes — 5 games, 16 sources, encrypted cookies, web dashboard, no cloud, no telemetry.**
 
@@ -135,13 +140,38 @@ Redemption got more transparent and self-cleaning:
 | `api.ennead.cc` (x2 endpoints) | JSON API | Working |
 | Pocket Tactics, TheClick, Eurogamer, MMO Culture, Playnforge | CSS guides | Working |
 
+## Nuitka packaging
+
+This fork ships the app as a [Nuitka](https://nuitka.net) **folder-mode**
+build instead of the PyInstaller onedir build used upstream. The runtime
+behaviour, data layout (`%LOCALAPPDATA%\HoYo Code Monitor`), and Inno
+Setup installer are otherwise identical.
+
+- **Bundle**: Nuitka standalone folder (`dist\hoyo-code-monitor`) — exe +
+  DLLs + data files (templates, config.toml, Playwright driver) side by
+  side, no `_internal`/`_MEIPASS` unpacking step.
+- **Build**: `build_nuitka.ps1` (`--standalone --lto=yes
+  --enable-plugin=anti-bloat`); CI compiles ~900 C files and caches the
+  Nuitka object cache (`actions/cache` on `~/.cache/nuitka`), so the first
+  build is ~15–25 min and subsequent unchanged builds ~3–5 min.
+- **Playwright**: bundled via `--include-package=playwright` + data-file
+  copy of the driver, so `ensure_chromium()` works offline; the Chromium
+  browser itself still auto-downloads on first re-login (as in upstream).
+
+```powershell
+# Local build (MSVC Build Tools required)
+pip install nuitka ordered-set zstandard
+powershell -ExecutionPolicy Bypass -File build_nuitka.ps1
+# -> dist\hoyo-code-monitor\  (package with Inno via installer.iss)
+```
+
 ## Install from the installer
 
-Download the latest release from [GitHub Releases](https://github.com/retvil/hoyo-code-monitor/releases):
+Download the latest release from [GitHub Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases):
 
 | File | Description |
 |---|---|
-| `hoyo-code-monitor-X.Y.Z-setup.exe` | Inno Setup installer (per-user, no admin rights needed) |
+| `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` | Inno Setup installer (per-user, no admin rights needed) |
 
 ### Interactive install
 
@@ -155,14 +185,17 @@ Download the latest release from [GitHub Releases](https://github.com/retvil/hoy
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.6.0-setup.exe /S
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.6.0-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.6.0-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /desktop=no /startup=no
 ```
+
+(Substitute `X.Y.Z-nuitka.N` with the current release, e.g.
+`hoyo-code-monitor-1.6.22-nuitka.0-setup.exe`.)
 
 ### Uninstall
 

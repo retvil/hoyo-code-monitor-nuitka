@@ -1,6 +1,6 @@
-# HoYo Code Monitor
+# HoYo Code Monitor (Nuitka)
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 [🇬🇧 English](../README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇦 Українська](README.uk.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | **🇪🇸 Español** | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)
 
@@ -87,11 +87,11 @@ El canje de códigos es más transparente y se autocompacta:
 
 ## Instalar desde el instalador
 
-Descarga la última versión desde [GitHub Releases](https://github.com/retvil/hoyo-code-monitor/releases):
+Descarga la última versión desde [GitHub Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases):
 
 | Archivo | Descripción |
 |---|---|
-| `hoyo-code-monitor-X.Y.Z-setup.exe` | Instalador Inno Setup (por usuario, sin necesidad de derechos de administrador) |
+| `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` | Instalador Inno Setup (por usuario, sin necesidad de derechos de administrador) |
 
 ### Instalación interactiva
 
@@ -103,13 +103,13 @@ Descarga la última versión desde [GitHub Releases](https://github.com/retvil/h
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.5.3-setup.exe /S
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.5.3-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.5.3-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /desktop=no /startup=no
 ```
 
 ### Desinstalación

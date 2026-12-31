@@ -45,7 +45,16 @@ redemption are tedious.
 
 ## Constraints
 
-Local only, single user, offline-capable core, no admin rights, Python 3.11+, Windows 10/11.
+Local only, single user, offline-capable core, no admin rights, Python 3.11+,
+Windows 10/11.
+
+## Packaging
+
+Shipped as a **Nuitka folder-mode** build (this fork) packaged by Inno
+Setup. `build_nuitka.ps1` compiles `src/cli.py` to a `dist\hoyo-code-monitor`
+directory (exe + DLLs + data files); `installer.iss` bundles it per-user.
+The upstream PyInstaller onedir build is no longer used here — see the
+"Nuitka packaging" section in the main README for build details.
 
 ## Data locations
 

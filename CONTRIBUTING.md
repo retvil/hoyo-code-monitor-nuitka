@@ -1,4 +1,4 @@
-# Contributing to HoYo Code Monitor
+# Contributing to HoYo Code Monitor (Nuitka)
 
 This is a single-author project. PRs and issues are welcome for:
 
@@ -6,11 +6,17 @@ This is a single-author project. PRs and issues are welcome for:
 - New data sources (see `src/sources.py`)
 - i18n strings for a new language (see `src/i18n.py`)
 
+> **Note:** this repo is the Nuitka-packaging fork of
+> [retvil/hoyo-code-monitor](https://github.com/retvil/hoyo-code-monitor).
+> App logic changes belong upstream first and get merged in here; this repo
+> owns the build/packaging layer (`build_nuitka.ps1`, `installer.iss`,
+> the Nuitka section of `ci-cd.yml`).
+
 ## Development setup
 
 ```powershell
-git clone https://github.com/retvil/hoyo-code-monitor
-cd hoyo-code-monitor
+git clone https://github.com/retvil/hoyo-code-monitor-nuitka
+cd hoyo-code-monitor-nuitka
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -32,7 +38,9 @@ All three must be green before opening a PR.
 1. Bump `APP_VERSION` in `src/constants.py`, `version` in `pyproject.toml`,
    and `MyAppVersion` in `installer.iss` (all three must match).
 2. Update `CHANGELOG.md` (Keep a Changelog format).
-3. Build locally: `pyinstaller genshin-code-monitor.spec --clean && iscc "/DMyAppVersion=<ver>" installer.iss`.
+3. Build locally: `powershell -ExecutionPolicy Bypass -File build_nuitka.ps1 && iscc "/DMyAppVersion=<ver>" installer.iss`
+   (or just `pip install nuitka ordered-set zstandard` + the script; CI does
+   the full Nuitka → Inno pipeline on tag push).
 4. Run `pytest` + `ruff` + `mypy` once more.
 5. `git tag v<version> && git push --tags` — CI creates a draft release;
    review and publish from the GitHub UI.

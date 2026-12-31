@@ -1,6 +1,6 @@
-# HoYo Code Monitor
+# HoYo Code Monitor (Nuitka)
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 **再也不错过 HoYoverse 兑换码 —— 5 款游戏的本地监控与自动兑换，就在你的电脑上。**
 
@@ -103,9 +103,9 @@ v1.6.0 审计修复了 45 个不同严重级别的问题。主要变更：
 
 ## 现成构建
 
-从 [Releases](https://github.com/retvil/hoyo-code-monitor/releases) 下载安装程序：
+从 [Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) 下载安装程序：
 
-- **Windows** — `hoyo-code-monitor-1.5.2-setup.exe` (按用户安装，无需管理员权限)
+- **Windows** — `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` (按用户安装，无需管理员权限)
 
 静默安装：`setup.exe /S`。组件：桌面快捷方式、Windows 开机自启 (默认全部开启)。
 

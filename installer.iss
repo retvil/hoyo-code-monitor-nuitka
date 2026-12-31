@@ -15,7 +15,7 @@
 
 #define MyAppName "HoYo Code Monitor"
 #define MyAppPublisher "HoYo Code Monitor Contributors"
-#define MyAppURL "https://github.com/retvil/hoyo-code-monitor"
+#define MyAppURL "https://github.com/retvil/hoyo-code-monitor-nuitka"
 #define MyAppExeName "hoyo-code-monitor.exe"
 
 ; CI injects the real version; fall back to the last known release.
@@ -62,9 +62,10 @@ Name: "desktopicon"; Description: "Create a &desktop shortcut"; GroupDescription
 Name: "autostart"; Description: "Launch {#MyAppName} automatically when you log in to Windows"; GroupDescription: "Startup:"
 
 [Files]
-; Ship the entire onedir PyInstaller build (mirrors NSIS File /r "dist\...").
-; ignoreversion: always copy, so a reinstall/upgrade actually replaces the
-; app files (the default skiplowerversion would keep stale files).
+; Ship the entire Nuitka folder build (build_nuitka.ps1 emits
+; dist\hoyo-code-monitor\* with the exe + DLLs + data). ignoreversion:
+; always copy, so a reinstall/upgrade actually replaces the app files
+; (the default skiplowerversion would keep stale files).
 Source: "dist\hoyo-code-monitor\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
 ; Branded icon referenced by the shortcuts.
 Source: "assets\icon.ico"; DestDir: "{app}\assets"; Flags: ignoreversion

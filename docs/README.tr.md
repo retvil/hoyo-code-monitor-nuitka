@@ -1,6 +1,6 @@
-# HoYo Code Monitor
+# HoYo Code Monitor (Nuitka)
 
-[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor?sort=date)](https://github.com/retvil/hoyo-code-monitor/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor/releases)
+[![Release](https://img.shields.io/github/v/release/retvil/hoyo-code-monitor-nuitka?sort=date)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) [![License MIT](https://img.shields.io/badge/license-MIT-green)](../LICENSE) [![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/retvil/hoyo-code-monitor-nuitka/releases)
 
 [🇬🇧 English](../README.md) | [🇷🇺 Русский](README.ru.md) | [🇺🇦 Українська](README.uk.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | **🇹🇷 Türkçe** | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)
 
@@ -86,11 +86,11 @@ Kod geçersiz kılma artık daha şeffaf ve kendini temizleyici:
 
 ## Yükleyiciden yükleme
 
-En son sürümü [GitHub Releases](https://github.com/retvil/hoyo-code-monitor/releases) adresinden indirin:
+En son sürümü [GitHub Releases](https://github.com/retvil/hoyo-code-monitor-nuitka/releases) adresinden indirin:
 
 | Dosya | Açıklama |
 |---|---|
-| `hoyo-code-monitor-X.Y.Z-setup.exe` | Inno Setup yükleyicisi (geçerli kullanıcı için, yönetici hakları gerekmez) |
+| `hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe` | Inno Setup yükleyicisi (geçerli kullanıcı için, yönetici hakları gerekmez) |
 
 ### Etkileşimli yükleme
 
@@ -102,13 +102,13 @@ En son sürümü [GitHub Releases](https://github.com/retvil/hoyo-code-monitor/r
 
 ```powershell
 # Per-user install, no prompts
-hoyo-code-monitor-1.5.3-setup.exe /S
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S
 
 # Install to a specific directory
-hoyo-code-monitor-1.5.3-setup.exe /S /D=C:\Games\HoYoMonitor
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /D=C:\Games\HoYoMonitor
 
 # No desktop shortcut, no autostart
-hoyo-code-monitor-1.5.3-setup.exe /S /desktop=no /startup=no
+hoyo-code-monitor-X.Y.Z-nuitka.N-setup.exe /S /desktop=no /startup=no
 ```
 
 ### Kaldırma

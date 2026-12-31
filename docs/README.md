@@ -1,6 +1,8 @@
-# HoYo Code Monitor — Documentation
+# HoYo Code Monitor (Nuitka) — Documentation
 
-Local promo-code monitoring and auto-redemption for 5 HoYoverse games.
+Local promo-code monitoring and auto-redemption for 5 HoYoverse games. This is
+the **Nuitka packaging fork** — see the main [README](../README.md) for the
+"Nuitka packaging" build notes.
 
 **[🇬🇧 English](../README.md)** | [🇷🇺 Русский](README.ru.md) | [🇺🇦 Українська](README.uk.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)
 
@@ -41,7 +43,7 @@ UI screenshots live in [`screenshots/`](screenshots/) — six languages × six s
 
 **[Nod33Eset](https://github.com/retvil)** | [sdinc.dev](https://sdinc.dev)
 
-- **Issues / PRs:** [github.com/retvil/hoyo-code-monitor/issues](https://github.com/retvil/hoyo-code-monitor/issues)
+- **Issues / PRs:** [github.com/retvil/hoyo-code-monitor-nuitka/issues](https://github.com/retvil/hoyo-code-monitor-nuitka/issues)
 - **Telegram:** [@Nod33Eset](https://t.me/Nod33Eset)
 - **Email:** [hello@sdinc.dev](mailto:hello@sdinc.dev)
 

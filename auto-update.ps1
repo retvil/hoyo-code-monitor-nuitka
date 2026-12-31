@@ -32,7 +32,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$Repo     = "retvil/hoyo-code-monitor"
+$Repo     = "retvil/hoyo-code-monitor-nuitka"
 $ApiBase  = "https://api.github.com/repos/$Repo"
 
 # ---------------------------------------------------------------------------

@@ -46,8 +46,8 @@
 ## CI / Release
 
 - ✅ `.github/workflows/ci-cd.yml` — smoke-test Inno Setup installer добавлен.
-- ✅ `ci-cd.yml` — `pip install pyinstaller`: pyinstaller перенесён в `pyproject.toml [dev]` (кэшируется `actions/setup-python cache: pip`), NSIS (pip) удалён — `ISCC.exe` предустановлен на windows-раннерах.
-- ✅ `ci-cd.yml` — draft-release на тег `v*` добавлен (job `draft-release-on-tag`). Пути исправлены: `dist/genshin-code-monitor` → `dist/hoyo-code-monitor` (spec COLLECT name).
+- ✅ `ci-cd.yml` — Nuitka build: `pip install nuitka ordered-set zstandard` + `build_nuitka.ps1` (folder mode, LTO, anti-bloat); PyInstaller spec удалён.
+- ✅ `ci-cd.yml` — draft-release на тег `v*` (job `draft-release-on-tag`). Пути: `dist/cli.dist` → `dist/hoyo-code-monitor` (Nuitka выходной каталог).
 - ✅ `ci-cd.yml` — `permissions: contents: write` для создания GitHub releases (HTTP 403 fix). (коммит 0333e37)
 - ✅ `installer.iss` — `DisableDirPage=no` (выбор пути установки). (коммит 7308e78)
 
