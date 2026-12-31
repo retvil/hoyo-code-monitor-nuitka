@@ -55,9 +55,6 @@ $nuitka_args = @(
     # needs (Dependency Walker on Windows) into its local cache without
     # prompting.
     "--assume-yes-for-downloads",
-    # Reuse .o files from previous CI runs when the source is unchanged.
-    # Cuts follow-up builds from ~15-25 min to ~3-5 min.
-    "--cache-results=yes",
     # Nuitka sets sys.frozen=True in the compiled exe, so the source-mode
     # paths.py / cookies_login.py / autostart.py frozen-detection all works
     # unchanged. The data files below land beside the exe in the .dist
