@@ -7,6 +7,7 @@ source of truth. Both cases are handled here.
 
 Source mode: the repo's `templates/` directory (relative to this file).
 """
+
 from __future__ import annotations
 
 import sys
@@ -26,5 +27,6 @@ def templates_dir() -> Path:
     if frozen_templates.is_dir():
         return frozen_templates
 
-    # Last resort: fall back to the source path (will raise clearly at render time).
+    # Last resort: fall back to the source path (will raise clearly at render
+    # time).
     return local

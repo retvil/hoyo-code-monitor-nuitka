@@ -1,13 +1,13 @@
-# build_nuitka.ps1 — Nuitka folder-mode build for HoYo Code Monitor
+# build_nuitka.ps1 - Nuitka folder-mode build for HoYo Code Monitor
 #
-# Replaces the PyInstaller path (`pyinstaller genshin-code-monitor.spec
-# --clean`). Nuitka compiles src/cli.py to native C code and emits a
-# "src.cli.dist" folder containing the exe + DLLs + data files. Inno Setup
-# packages that folder into the installer.
+# Replaces the PyInstaller path (pyinstaller genshin-code-monitor.spec
+# --clean). Nuitka compiles src/cli.py to native C code and emits a
+# "hoyo-code-monitor.dist" folder containing the exe + DLLs + data files.
+# Inno Setup packages that folder into the installer.
 #
 # Prerequisites (installed in CI):
 #   - nuitka, ordered-set, zstandard (pip install nuitka ordered-set zstandard)
-#   - MSVC Build Tools (cl.exe) — pre-installed on windows-latest
+#   - MSVC Build Tools (cl.exe) - pre-installed on windows-latest
 #
 # Usage:
 #   powershell -ExecutionPolicy Bypass -File build_nuitka.ps1
@@ -31,18 +31,23 @@ Remove-Item -Recurse -Force "dist" -ErrorAction SilentlyContinue
 #    --jobs=<n>             : parallel C compile
 #    --remove-output        : remove intermediate .build dir
 #    --output-dir=dist      : put the .dist folder under dist/
-#    --include-data-dir     : ship Playwright driver (node.exe + lib) so
-#                             cookie-login works without a separate browser install
+#    --output-filename      : name the entry exe
+#    --include-data-dir     : ship Playwright driver + templates + config beside
+#                            the exe so ensure_chromium() and templates_dir()
+#                            find them in the frozen layout
+#    --include-package=playwright : bundle the Playwright Python driver
 #    --nofollow-import-to   : drop dev/analysis tooling from the bundle
 $jobs = [Environment]::ProcessorCount
-if ($jobs -lt 2) { $jobs = 2 }
+if ($jobs -lt 2) {
+    $jobs = 2
+}
 
 $nuitka_args = @(
     "--standalone",
     "--windows-console-mode=disable",
     "--enable-plugin=anti-bloat",
     "--lto=yes",
-    ("--jobs={0}" -f $jobs),
+    "--jobs=$jobs",
     "--remove-output",
     "--output-dir=dist",
     "--output-filename=hoyo-code-monitor",
@@ -64,6 +69,9 @@ $nuitka_args = @(
 )
 
 # 4. Run the build.
+# Note: pass the flag array explicitly ($nuitka_args), not via "@nuitka_args"
+# - that syntax is PowerShell *splatting* and only works on hashtables,
+# so it would throw on an array.
 Write-Host ("Nuitka args: {0}" -f ($nuitka_args -join " "))
 python -m nuitka $nuitka_args
 
@@ -72,12 +80,24 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-# 5. Report the output.
-$distDir = "dist\src.cli.dist"
+# 5. Nuitka emits "dist\hoyo-code-monitor.dist". Rename it to the layout the
+# Inno script expects ("dist\hoyo-code-monitor") so the [Files] source path
+# keeps working.
+$distDir = "dist\hoyo-code-monitor.dist"
+$targetDir = "dist\hoyo-code-monitor"
 if (Test-Path $distDir) {
-    $total = (Get-ChildItem $distDir -Recurse -File | Measure-Object -Property Length -Sum).Sum / 1MB
-    $count = (Get-ChildItem $distDir -Recurse -File | Measure-Object).Count
-    Write-Host ("Nuitka build OK: {0} ({1} MB, {2} files)" -f $distDir, [math]::Round($total,1), $count)
+    if (Test-Path $targetDir) {
+        Remove-Item -Recurse -Force $targetDir
+    }
+    Rename-Item $distDir "hoyo-code-monitor"
+}
+
+# 6. Report the output.
+if (Test-Path $targetDir) {
+    $total = (Get-ChildItem $targetDir -Recurse -File | Measure-Object -Property Length -Sum).Sum / 1MB
+    $count = (Get-ChildItem $targetDir -Recurse -File | Measure-Object).Count
+    Write-Host ("Nuitka build OK: {0} ({1} MB, {2} files)" -f $targetDir, [math]::Round($total, 1), $count)
 } else {
-    Write-Host "WARNING: dist\src.cli.dist not found after build" -ForegroundColor Yellow
+    Write-Host "WARNING: $targetDir not found after build" -ForegroundColor Yellow
+    exit 1
 }
